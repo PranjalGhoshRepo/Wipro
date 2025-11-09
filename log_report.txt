@@ -1,0 +1,11 @@
+2025-11-09T05:45:41.337834+00:00 HP-Pavilion systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T05:45:41.337844+00:00 HP-Pavilion systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T05:45:41.338978+00:00 HP-Pavilion kernel: RAS: Correctable Errors collector initialized.
+2025-11-09T05:45:41.339256+00:00 HP-Pavilion kernel: WSL (218) ERROR: CheckConnection: getaddrinfo() failed: -5
+2025-11-09T05:45:41.893542+00:00 HP-Pavilion snapd[193]: helpers.go:159: error trying to compare the snap system key: system-key missing on disk
+2025-11-09T05:59:55.786410+00:00 HP-Pavilion wsl-pro-service[2325]: #033[33mWARNING#033[0m Could not ensure valid Landscape configuration: could not ensure valid Landscape configuration: could not register distro to Landscape: could not enable Landscape: /usr/bin/landscape-config: error: exit status 2.
+2025-11-09T05:59:55.786644+00:00 HP-Pavilion wsl-pro-service[2325]: landscape-config: error: no such option: --register-if-needed
+2025-11-09T06:36:31.300071+00:00 HP-Pavilion systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T06:36:31.300082+00:00 HP-Pavilion systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T06:36:31.301132+00:00 HP-Pavilion kernel: RAS: Correctable Errors collector initialized.
+2025-11-09T06:37:17.303327+00:00 HP-Pavilion kernel: WSL (215) ERROR: CheckConnection: getaddrinfo() failed: -5
